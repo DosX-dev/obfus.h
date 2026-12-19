@@ -1,98 +1,98 @@
 {
   "version": 6,
   "generatorVersion": 8,
-  "date": "2026-12-18",
-  "round": 63,
-  "commit": "8e7c4cf2b019d54bb5bea65c7980b5cb658cbba1",
+  "date": "2026-12-19",
+  "round": 64,
+  "commit": "7249421b4131ca913c63a3f0804d521ce4780bae",
   "headerSha256": "f39f9e67844e6c68f157bd87a71141382135261bcbe89f10ddb5282d1641c2fa",
   "toolchain": {
     "repository": "DosX-dev/TinyCC-builder",
-    "release": "2026-12-11",
-    "releaseId": 478744547,
-    "assetId": 866919856,
-    "name": "tinycc-windows-2026-12-11.zip",
-    "size": 9538774,
-    "url": "https://github.com/DosX-dev/TinyCC-builder/releases/download/2026-12-11/tinycc-windows-2026-12-11.zip",
-    "sha256": "0cd1fd54e365a4615e7b13e33f862749610a6fa5e8e1b8163e49f305a3c7b7ac",
+    "release": "2026-12-19",
+    "releaseId": 488938666,
+    "assetId": 905238229,
+    "name": "tinycc-windows-2026-12-19.zip",
+    "size": 9545959,
+    "url": "https://github.com/DosX-dev/TinyCC-builder/releases/download/2026-12-19/tinycc-windows-2026-12-19.zip",
+    "sha256": "4d9108026137edf75d8ea96651cce6fa3e67d233cda8f899186a2637387f4c6b",
     "versions": {
-      "x64": "tcc version 0.9.28rc mob@79ba990875c3 (x86_64 Windows)",
-      "x86": "tcc version 0.9.28rc mob@79ba990875c3 (i386 Windows)"
+      "x64": "tcc version 0.9.28rc mob@3d75aa81765c (x86_64 Windows)",
+      "x86": "tcc version 0.9.28rc mob@3d75aa81765c (i386 Windows)"
     }
   },
   "graphs": [
-    "161691bf9fb1cbdba9408c61a17127a9da58e28a8b6e344b2712cc6362cd659a",
-    "399dd457dc8ec196bfee8ebc0352224730a07d12acd39cf6a206fe651ad4c09a",
-    "63304d0f083010ae63faafbeb5002920a45bbff189513a54f701869975830ecb",
-    "2c86e25ea038beb9d5b7da22a6c5f9d32f373ee5c1fe3611ccf5a3b6f65872f9"
+    "f88ea1e513963a9f47fb902bada949a40a8f59379195913273791f22e686dc34",
+    "8ff9c8fc343ef61665fe05a1ae30b7f5cd0e5495539a8f5326cdf3aaa4547115",
+    "e01d65612b729515c3ddc669c70ad2b7649f8c24fb3f866de97bb07c07983524",
+    "d8b83c296195d9788fbdd878b67261b8f4f5cb659a3882e3f4db111330d05011"
   ],
   "witnesses": [
-    "2946111556c37ca2d8fa27899823f48b28590496145ea1a2f5b8209e03c11c44",
-    "6f3254425c71b079d9466c1995e9b0e63f0dadd67a4497c45ff1c64d22d6d4f8",
-    "93ea2ded244e2adff098a27b4e0566cf36b7af603899d48db7532922310cff34",
-    "c8bb677bd87024aaa89c8ecd3083253e10c191beee266b908f0cc117f6ac92ea"
+    "0d1b6ff5dc5481ec64e179a05f8e53b6affbbf9ae18159806c9fc52193ac0caf",
+    "29b0de42232f28b4c976704f50682d5d248dcca0b8d03a5d278cd55bc63bc296",
+    "fa8091a588632cf8b2c71b6a046561bf1a702cefda58e5687a81de433ebfde12",
+    "8f0723d3f99ac1de0f7cf4e54eb38c17c78402a89e286a3b2464e0feba95e14b"
   ],
   "shapes": [
-    "068874613d3e1aadc54bb30791f1a08e410c3c73b385dbd51f0fb9ada23407d8",
-    "b5a6bdd76ca9dfe924dd0003572bcbe26ca342df38f3fcb0e419a1d014cc99df",
-    "119cdc17c5e5a29afc6ea96f452a60e1a9227bcb389c0eee8c4664d1372c7619",
-    "74e8cbd1bf76e133172df82bfbc8428eb86eb243b9aef4f7d85be1e3f6c1748c"
+    "ac8d8766ac15ba00d54d3999674cd8b879063aa368be8350076d076041fde198",
+    "5af690eb9cd9f02f1eb9d7a9e4d0b38f448d6b4e0637761768c963bd26f0f990",
+    "b1fef18bddaf6daf211ae1fe368499ed991c3cb46335dbaa15e0c582e86ecfdf",
+    "7c0eb1a220c6e64c99cde706bc24861e0e5aca9994738ec54e63789a4f5d8fc2"
   ],
-  "historyCount": 250,
+  "historyCount": 254,
   "previous": {
-    "date": "2026-12-17",
-    "round": 62,
+    "date": "2026-12-18",
+    "round": 63,
     "answers": {
-      "easy": "0HgK$GQpVY%z",
-      "medium": "Fq-f-ADpQ?!P$rFXLE3@CQgi",
-      "hardcore": "S0hOUQa97pfM#0RO7JnFSB2Mh9vYNJIO",
-      "extreme": "_Zp!3Pc?Q$KlR6=vB$%8gV77e8vMph!n40@=7RE2mUhm4C!p"
+      "easy": "FDBd-yy*FjL8",
+      "medium": "fa5du+2ZVx%MibX8FEb1_wkY",
+      "hardcore": "oD_H#LjJms@yM$MY+%fuZ2Ulk!mEFNGz",
+      "extreme": "O**zzaoEVJ9#NW%Ng7TRsXNYGyAmPz#bPltDmU*EHUva4bWF"
     }
   },
   "files": [
     {
-      "name": "obfus-crackme-2026-12-18-round-63-easy-x64.zip",
+      "name": "obfus-crackme-2026-12-19-round-64-easy-x64.zip",
       "role": "easy",
-      "sha256": "a45885b8f43d5b247807198ee6a5e067f721fe20f16941d4a5cd46d9df53509f",
-      "size": 222379,
+      "sha256": "72dafba033b977e5f5c08a6d1f16264629cc84e98efaa74ff7c8b5143ec1d57f",
+      "size": 218075,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-18-round-63-easy-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-19-round-64-easy-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-18-round-63-medium-x64.zip",
+      "name": "obfus-crackme-2026-12-19-round-64-medium-x64.zip",
       "role": "medium",
-      "sha256": "1d844eea992b936d4c8bcbb26ffacb0e4c0d8b85f13e6907ddd80d40d9da3a85",
-      "size": 331282,
+      "sha256": "9ee82ed01e4dfcfbfda456760ffb32bf7a113cc2b82a162987ed0ea668930161",
+      "size": 305921,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-18-round-63-medium-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-19-round-64-medium-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-18-round-63-hardcore-x64.zip",
+      "name": "obfus-crackme-2026-12-19-round-64-hardcore-x64.zip",
       "role": "hardcore",
-      "sha256": "4972dd8a2c0aee095399bd05055fe747cb1d4918cc8933ca7d292dd96ab30917",
-      "size": 436114,
+      "sha256": "e9b2fdd87fe9150547d2a83558241df068d8dad50b48c5cbf0d8f82930ac9b2e",
+      "size": 513805,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-18-round-63-hardcore-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-19-round-64-hardcore-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-18-round-63-extreme-x64.zip",
+      "name": "obfus-crackme-2026-12-19-round-64-extreme-x64.zip",
       "role": "extreme",
-      "sha256": "006a0eb02ae0e3f598949eb33a67be76bbe20b9eb19704f6ee810bed54887b9e",
-      "size": 1052434,
+      "sha256": "2691bfb366519bf2d28e24d7cd0171386b0c553def953e045f8d9d2df9bedc21",
+      "size": 1115129,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-18-round-63-extreme-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-19-round-64-extreme-x64.zip"
     },
     {
-      "name": "answers-2026-12-18-round-63.json",
+      "name": "answers-2026-12-19-round-64.json",
       "role": "answers",
-      "sha256": "77ccb65786886a2d294e52330f53eab11dd231629d3cccccbf32931fd683f846",
+      "sha256": "6974e0ebb40a2fc35064a384290e45dbb39a9ccbdd82abb02b95d2e4b3bb6146",
       "size": 392,
       "storage": "private"
     },
     {
-      "name": "history-2026-12-18-round-63.json.gz",
+      "name": "history-2026-12-19-round-64.json.gz",
       "role": "history",
-      "sha256": "064d3f8bfec29278f4f1b1be4593e3b22fd3ea3abfb15cea3e821bbf1fbdcc4b",
-      "size": 12036410,
+      "sha256": "fdee1dd0664b94fada8f3c4522e2ebfd475531b8f63f4b879d048ef3e50c3ab8",
+      "size": 12246577,
       "storage": "private"
     }
   ]
