@@ -1,9 +1,9 @@
 {
   "version": 6,
   "generatorVersion": 8,
-  "date": "2026-12-22",
-  "round": 67,
-  "commit": "238fd819154fa808ba7cccda606e750f04c27483",
+  "date": "2026-12-23",
+  "round": 68,
+  "commit": "0b0cbd1d72a51aab927a69714ab2d7f12e611949",
   "headerSha256": "f39f9e67844e6c68f157bd87a71141382135261bcbe89f10ddb5282d1641c2fa",
   "toolchain": {
     "repository": "DosX-dev/TinyCC-builder",
@@ -20,79 +20,79 @@
     }
   },
   "graphs": [
-    "a3c41452199ea88dbd63d6e4cd71ac066f5c39ca7a30df1b6c419f2b85eda267",
-    "d97401bb5973ec863c5649f9e9142872a1ae7de2010cafb739e24a3afd298d79",
-    "7fe85bc402e1c61f4cd7432656a51771a7ce33e53f29bf631a20b14a1edd1a28",
-    "2d294f699b06cb7ff73f2d0ea2933b7e4d3061db1b3dc3d2c189da14c0e3814c"
+    "de62c4de981ee60e6adfc3d565652aaeae9fa0ad6861616fafebc268a028a532",
+    "c3fc721353da4e5ceeaa6c6978e8121dc3281e9b4648bc2163d97b86def2bbd1",
+    "adc0389a567ee902c06fed4fe4cb6470b49c259f9153a063573b51f6dacdf893",
+    "b94abe2ceac28465ca570ce144e5d00e5191ab13766dca81214647451feabc8e"
   ],
   "witnesses": [
-    "3c724c1e5b952251075c0c478ce96a46976485390e7a7fe99828f6fdcadab91d",
-    "39004ece32539feedb1604eeb6f041894a655e923c36fdc7f2f8dda1705ff1fb",
-    "32a8179580e8c67de8f35bfdf92b50155d3c8b45d4904b164fcfc13d2da9c897",
-    "4c3caec50a97e0ee87d8db7b7448055eec60376a68c5232c133b9950c8b36c15"
+    "a1fde2e3292ff68cd67491ec28754d28b9007662221a4ede39e0c28ce321472e",
+    "da8743a9e1235f9b638265fe7a0f41bbbe0fcd0829714c00ce30aee3f29c86ed",
+    "153f3e6ebe2b1158403eb02eb3bfe60d8d23b06e8422730f3d5098f9b0dd1cef",
+    "482ebfffce55151526c0107e65c101d3878149e058f84d2d1a87fd2e2bfb12fa"
   ],
   "shapes": [
-    "07452fb6bd5a529f67a1bed262a6ed43fd6d2714d610388882069c0280d8edc4",
-    "a891a320c84133944b24a527ce68c0a73b156a99b7149dd4aa1915d0d1f9dda8",
-    "add126d10c2c0792f3f8610914983c4dc855b70f74e3df812f3568160305c86e",
-    "225f09f609ca930ddc3a0656cf5983f9a6013dcb0ecfbea83c2b0e48bfb12d5f"
+    "047ec290aa4c6e06897ba54ff6f1b7bc7a3293e8fe3fbfdcd54cdf947cdc87f2",
+    "692f23b6180d8bc26cead0eb4d1d41aacacb9786f6325a0e627bdc395683e559",
+    "f5dfb13568a24bf89adb9ccdbbebf200d7f7994d432280bcec304c4e2480125a",
+    "69b6ba30578301d00c9f05f944a7cc8a1ef92502322123378cd23ca4608cbf26"
   ],
-  "historyCount": 266,
+  "historyCount": 270,
   "previous": {
-    "date": "2026-12-21",
-    "round": 66,
+    "date": "2026-12-22",
+    "round": 67,
     "answers": {
-      "easy": "qYPxTcY+Q&Tn",
-      "medium": "B%y_FyDE?&a%zrBoKU24_XoT",
-      "hardcore": "p@4I%B3B$iD7f0ZWorE+=nRn2RsVlTrb",
-      "extreme": "+1c5C#a3K#YB7FYst#NcGCrq*dqJx#FGP+q8c25?WbA&p*XY"
+      "easy": "HWTDVgoW0CO%",
+      "medium": "&j8BGyVlhbOZv7FY?hw&=5e9",
+      "hardcore": "PyO#+29I-ArC3-l5gh=_TmaFz&Hk$31k",
+      "extreme": "PwWaU1cLf#%K#P8*27CiQnd443QhwLwJL@jNQzQ71qYYG50Y"
     }
   },
   "files": [
     {
-      "name": "obfus-crackme-2026-12-22-round-67-easy-x64.zip",
+      "name": "obfus-crackme-2026-12-23-round-68-easy-x64.zip",
       "role": "easy",
-      "sha256": "2b9c110f10bf7e56c339101c8c4f60f5df055282b6ac84af97584603928cf182",
-      "size": 223987,
+      "sha256": "f23b557988ee6043bc2ee77f85bc55151cab0e77751b7eabc003dfc9acf396d9",
+      "size": 216296,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-22-round-67-easy-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-23-round-68-easy-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-22-round-67-medium-x64.zip",
+      "name": "obfus-crackme-2026-12-23-round-68-medium-x64.zip",
       "role": "medium",
-      "sha256": "b1cd0a8a32a72a4ad7a8253498c7e50dd8116c2dd40b9c98260fd47d751a4d7d",
-      "size": 316028,
+      "sha256": "353ac60699e69b5560e61ed0c39b89186c2b95034b3f3a97557056cce53c8c4b",
+      "size": 306624,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-22-round-67-medium-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-23-round-68-medium-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-22-round-67-hardcore-x64.zip",
+      "name": "obfus-crackme-2026-12-23-round-68-hardcore-x64.zip",
       "role": "hardcore",
-      "sha256": "1e1622d0394aff11c769205059b38a480c7c8b251c51ac4e9e153b1364b2691b",
-      "size": 487609,
+      "sha256": "d732d1bcf1a2be717a3342562eaa7ce6d5d5900f581e01bdaf84937af0f45d93",
+      "size": 477076,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-22-round-67-hardcore-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-23-round-68-hardcore-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-22-round-67-extreme-x64.zip",
+      "name": "obfus-crackme-2026-12-23-round-68-extreme-x64.zip",
       "role": "extreme",
-      "sha256": "7e2f3f64ab526a17d2221187cd167508758c84912ba7f2df803054d5e776f11d",
-      "size": 984801,
+      "sha256": "e3f4d0c075035d2350f980da97410a1ad35429561de4c477e3c3de0241ad7941",
+      "size": 825005,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-22-round-67-extreme-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-23-round-68-extreme-x64.zip"
     },
     {
-      "name": "answers-2026-12-22-round-67.json",
+      "name": "answers-2026-12-23-round-68.json",
       "role": "answers",
-      "sha256": "8ada35099cc449c988b1204ccfa011e690f0fec6d8d61c1d8cdacb3570abfbc4",
+      "sha256": "1c59c57cdd5eb363e27b94e23ce44a29fd8d2efe7e4bf164a63701639a6c0f70",
       "size": 392,
       "storage": "private"
     },
     {
-      "name": "history-2026-12-22-round-67.json.gz",
+      "name": "history-2026-12-23-round-68.json.gz",
       "role": "history",
-      "sha256": "a88db955c48e9bb97af5aa37476fc46da9675189512e396902282c0342682ebe",
-      "size": 12634264,
+      "sha256": "f40569308e7300ed5fa6d0baa75424e454dc4835ca4a386fe96d1563a224c476",
+      "size": 12653840,
       "storage": "private"
     }
   ]
