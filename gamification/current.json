@@ -1,10 +1,10 @@
 {
   "version": 6,
   "generatorVersion": 8,
-  "date": "2026-12-31",
-  "round": 76,
-  "commit": "1669ac8a37742c72018ec7c3cf08c0b75889a555",
-  "headerSha256": "f39f9e67844e6c68f157bd87a71141382135261bcbe89f10ddb5282d1641c2fa",
+  "date": "2027-01-01",
+  "round": 77,
+  "commit": "e795e2c1d7704127ca51b63d27821fdec2f66a7d",
+  "headerSha256": "86fe02d1181d775291ce7818848451d37a0007aba99e43cdeb226e25b9436f5f",
   "toolchain": {
     "repository": "DosX-dev/TinyCC-builder",
     "release": "2026-12-26",
@@ -20,79 +20,79 @@
     }
   },
   "graphs": [
-    "53d1154796527aaa3664849747a38ef06265c0f980b240bf64e9a4380446d7b0",
-    "6ce69b47379c20a1e524ca5dee42a6c259234b9bf30d396b5ff2fee74c9ce74d",
-    "2cdb64bf23892e97b5110302cbd7c2b162ac7260e8de5ad29e48f935574ffa0c",
-    "7da37c4571166d6400e584b0d5415d400ba87268af954792f1f7c837922446dc"
+    "984dfd428dec1c44b158ae8a88896ad86be948ae04bb42fec2ffe3b4343025b9",
+    "0d850aa87b49d4bf218e07a417d45e9bb05b01f175b90962261b7daeecf88785",
+    "6f4e27bceeec8279e9ef6f900a8067257e787456d8b45e746ad2937145287c63",
+    "a60063a87d04e7716a0b2bc1e6993bc995ba27f2dc1cc08663ee789d178c2853"
   ],
   "witnesses": [
-    "137d7518ab472aebbd070a2b3e12351774d1428b52a1e5a9b9956e00ec76f963",
-    "c5bc9c9fbb357ceed10903ebe2a4c1bc147a4293019497ddb5218811bfa75d43",
-    "b2aeaa76ce49a802dad384a47e712b0af48526569716b6e72012867e850f08b9",
-    "1f47c32f06d74767e450d327bbeb23832c1fa9dbefe2dcb589aca2d1154318a3"
+    "db14bf777dd886a089981ff580a7b1a2a44826565ffb6a5217880a848a61e8a5",
+    "4eac79c94c74fd4c2da3022b5a583d1b87234fa407d4f0563d3871d184f1bc76",
+    "2c91ec53998a271b9114c92dfc73897f1ff0d09ec0dbdccec15e4e93926ae0e7",
+    "42e9f6a13bf7a8525fad5a5c76205b4d2b8275fe8f2fe052cebec2c1232034ba"
   ],
   "shapes": [
-    "bec0306ede3fd9311bafe1ee2f1da51917735a7dd54916e04e6c55613381d49f",
-    "e292b8d334a8a7242f738fbe9fc1245a86cfe43690012e58ba25b78cbba98dcf",
-    "b906eb7bb6cb7ce6b408e4a7b9c692a4abf7e9b7f309edfdc42309b5dfba8d6e",
-    "08724dc89f4ea8a203e650ca36417c55e078b096170ab412221654e89410de6e"
+    "9b7192206c28528ad2f83355385c91eeeb2e5dd32dd97799f81804835efda991",
+    "e0a188d65f5a0390445a25d9b4abcad4cfab4a06bc0a794fe750f386cdf2a4b8",
+    "1b52bc87b65f63613b0f00c471c06d4d66c106bf3d517f0bf31157c1a86d2052",
+    "04a6709aae5d240563f0254bfe743408cbb0f62b1eb44ec60b2528ee3fd5bad2"
   ],
-  "historyCount": 302,
+  "historyCount": 306,
   "previous": {
-    "date": "2026-12-30",
-    "round": 75,
+    "date": "2026-12-31",
+    "round": 76,
     "answers": {
-      "easy": "BKlcY9R=9I$!",
-      "medium": "6Aveytzy#XXl#HS7pA%Y$1zm",
-      "hardcore": "K2uhc1zHS!01cpgiSJ-jf7p#=O45B587",
-      "extreme": "fFJ9ZJbaH=bN-%2wAH&g*s=y8FY19ZGkTvLo=Je03Q-&EAqI"
+      "easy": "By7xc6DzgjOJ",
+      "medium": "GeJea_%@-EymP1t5VTZ924LB",
+      "hardcore": "lC1d#8AHwhJiLD0nn8Zry9@F33%ofl+t",
+      "extreme": "LkdkAeH_sBMTVS3izv!=!jZwzM?T4x3JF%Y_-pEpwnMAiCEF"
     }
   },
   "files": [
     {
-      "name": "obfus-crackme-2026-12-31-round-76-easy-x64.zip",
+      "name": "obfus-crackme-2027-01-01-round-77-easy-x64.zip",
       "role": "easy",
-      "sha256": "da32e1bd0156a6828e5c3719854d602cb17eac32d92aa1facc7628cb0b13d268",
-      "size": 215655,
+      "sha256": "f6f5ff7fd85139d30ffb9aed90caa826687ecf6382fba742c726803bda5d2a03",
+      "size": 219295,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-31-round-76-easy-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2027-01-01-round-77-easy-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-31-round-76-medium-x64.zip",
+      "name": "obfus-crackme-2027-01-01-round-77-medium-x64.zip",
       "role": "medium",
-      "sha256": "ed56874954424928ff94c780ce914f08b418d8b7bda8d6132df7747d5c4959ca",
-      "size": 309635,
+      "sha256": "1a2a3790db71f9d30ab6dcaf5564748c2a57b10e82bc702ace182fc074bd5383",
+      "size": 299377,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-31-round-76-medium-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2027-01-01-round-77-medium-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-31-round-76-hardcore-x64.zip",
+      "name": "obfus-crackme-2027-01-01-round-77-hardcore-x64.zip",
       "role": "hardcore",
-      "sha256": "daabdd4ff754388b6e03c588aed00282a8972688965b40d68778ba38745a77ae",
-      "size": 489561,
+      "sha256": "738ea87b59ccc4a6aa8299c08903dd8103346a7c47c24d117e5371ab65158d92",
+      "size": 461471,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-31-round-76-hardcore-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2027-01-01-round-77-hardcore-x64.zip"
     },
     {
-      "name": "obfus-crackme-2026-12-31-round-76-extreme-x64.zip",
+      "name": "obfus-crackme-2027-01-01-round-77-extreme-x64.zip",
       "role": "extreme",
-      "sha256": "222386a6784b9d840c65470a722df2ccd7cd902ac3bf07b22ece60c56f53f84b",
-      "size": 928942,
+      "sha256": "2d6a17e37b6fb57eea3c3102cafc83710f840850f8bdee18289ebb3f4da42154",
+      "size": 1070155,
       "storage": "public",
-      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2026-12-31-round-76-extreme-x64.zip"
+      "url": "https://github.com/DosX-dev/obfus.h/releases/download/daily-crackme/obfus-crackme-2027-01-01-round-77-extreme-x64.zip"
     },
     {
-      "name": "answers-2026-12-31-round-76.json",
+      "name": "answers-2027-01-01-round-77.json",
       "role": "answers",
-      "sha256": "d5da70e7649ab7441d68eba5bb41ba1e35505e8b0cac3c9ed103eb36f9872f04",
+      "sha256": "0466bd109627445e79a0885a299c098c1f4f6e5be431f05f84c2e475e55b5f05",
       "size": 392,
       "storage": "private"
     },
     {
-      "name": "history-2026-12-31-round-76.json.gz",
+      "name": "history-2027-01-01-round-77.json.gz",
       "role": "history",
-      "sha256": "2f73de7b4f27e39ab7d96261c5f843284d04ff9528ffb307e860ea829f769214",
-      "size": 12628430,
+      "sha256": "940c05caeebb44e83cd7068408162fbf9043402809ed1a34d9acc94df84c87f5",
+      "size": 12616380,
       "storage": "private"
     }
   ]
