@@ -6,7 +6,7 @@
         ╚██████╔╝██████╔╝██║     ╚██████╔╝███████║ ██╗ ██║  ██║
          ╚═════╝ ╚═════╝ ╚═╝      ╚═════╝ ╚══════╝ ╚═╝ ╚═╝  ╚═╝
               Very reliable armor for your C programs!
-                    Coded by (C) DosX, 2026
+                    Coded by (C) DosX, 2027
 
  [Build settings]
  ~ OBFH_SEED                     = unsigned 32-bit build seed (default: 0u)
